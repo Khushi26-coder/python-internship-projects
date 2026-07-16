@@ -24,7 +24,7 @@ python clock.py
 A two-player Connect Four game with an interactive graphical interface.
 
 Features:
-- Mouse-based gameplay
+- Keyboard-based gameplay using arrow keys
 - Turn-based system
 - Win detection (horizontal, vertical, diagonal)
 - Restart functionality
